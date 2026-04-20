@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>街霸6 角色攻略查阅器</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div class="bg-blur" id="bgBlur"></div>
+<div class="app">
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h2>⚔️ 角色列表</h2>
+      <input type="text" class="search-box" id="charFilter" placeholder="筛选角色...">
+    </div>
+    <div class="char-list" id="charList"></div>
+    <div class="shortcut-hint">Ctrl+K 全局搜索 | Esc 返回</div>
+  </aside>
+
+  <!-- Main -->
+  <div class="main">
+    <div class="char-bg" id="charBg" style="display:none"></div>
+    <div class="header">
+      <h1 style="cursor:pointer" onclick="showWelcome()">STREET FIGHTER 6</h1>
+      <span class="subtitle">角色攻略查阅器</span>
+    </div>
+    <div class="global-search">
+      <input type="text" class="global-search-box" id="globalSearch" placeholder="🔍 搜索连段、招式、术语...（支持多关键词，用空格分隔）">
+    </div>
+    <div class="content" id="content">
+      <div class="loading">
+        <div class="loading-spinner"></div>
+        <p>正在加载数据...</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+      <!-- GIF 预览弹窗 -->
+      <div id="gif-modal" class="gif-modal" style="display:none;">
+        <div class="gif-modal-content">
+          <span id="gif-modal-close" class="gif-modal-close">&times;</span>
+          <div id="gif-modal-title" class="gif-modal-title"></div>
+          <img id="gif-modal-img" class="gif-modal-img" src="" alt="GIF 预览">
+        </div>
+      </div>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+<div class="image-lightbox" id="imageLightbox" aria-hidden="true">
+  <button class="image-lightbox-close" id="imageLightboxClose" aria-label="关闭预览">×</button>
+  <div class="image-lightbox-stage">
+    <img class="image-lightbox-img" id="imageLightboxImg" alt="招式判定图预览">
+    <div class="image-lightbox-caption" id="imageLightboxCaption"></div>
+  </div>
+</div>
+<button class="mobile-toggle" id="mobileToggle">☰</button>
+<button class="back-to-top" id="backToTop">↑</button>
+
+<script src="/static/js/app.js"></script>
+</body>
+</html>

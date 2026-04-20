@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# 大文件（超过 GitHub 限制）
+*.mp4
+*.avi
+*.mkv
+
+# hitbox 原始 GIF（保留 thumb 缩略图）
+data/*/hitbox/*.gif
+data/*/gifs/*.gif
+!data/*/hitbox/thumb/
